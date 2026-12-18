@@ -1,6 +1,6 @@
 # OpenEmployeeAI
 
-**Project owner: [Perirun](https://perirun.com).** · [Try the approval example](https://landing-openemployeeai.vercel.app/#example)
+**Project owner: [Perirun](https://perirun.com).** · [Try the approval example](https://openemployee.dev/#example)
 
 Where should an AI employee stop and ask before it acts? OpenEmployee is an open-source design for giving each tool call its own execution and approval boundary.
 
